@@ -1,0 +1,17 @@
+name: Swift CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container: swift:6.0
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run package tests
+        run: swift test
+      - name: Run examples
+        run: swift run foundations-demo
