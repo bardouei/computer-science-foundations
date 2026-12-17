@@ -21,3 +21,18 @@ Icon
 # Swift Package Manager
 .build/
 .swiftpm/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+
+# Local project snapshots
+/.local-work-*/
+
+# Xcode and Swift
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.p8
+*.p12
+*.mobileprovision
