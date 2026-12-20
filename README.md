@@ -20,12 +20,18 @@ The executable demonstrates sorting and searching, Fibonacci, a shortest path, p
 
 ## Study topics
 
-| Guide | What is implemented |
-|---|---|
-| [Algorithms](Algorithms/README.md) | Linear and first-match binary search, insertion, merge and heap-based sorting, Fibonacci, longest common subsequence and minimum coin change |
-| [Data Structures](DataStructures/README.md) | Stack, queue, binary heap, binary search tree, directed and undirected graphs, BFS, DFS and unweighted shortest paths |
-| [Discrete Mathematics](DiscreteMathematics/README.md) | Set relations and products, propositional evaluation and truth tables, factorials, permutations and combinations |
-| [Problem Solving](ProblemSolving/README.md) | Two Sum, balanced brackets, maximum subarray and shortest reach, with examples and edge cases |
+| Guide | Topics | Try an edge case |
+|---|---|---|
+| [Algorithms](Algorithms/README.md) | Search, sorting, Fibonacci, longest common subsequence and coin change | [A greedy choice loses](Tests/AlgorithmsTests/AlgorithmsTests.swift#L43-L49). For 6, two 3s beat a 4 and two 1s. |
+| [Data Structures](DataStructures/README.md) | Stack, queue, heap, search tree, graph traversal and shortest paths | [An isolated vertex](Tests/DataStructuresTests/DataStructuresTests.swift#L81-L95) has a path to itself, but none from another component. |
+| [Discrete Mathematics](DiscreteMathematics/README.md) | Set relations, truth tables, factorials, permutations and combinations | [Overflow](Tests/DiscreteMathematicsTests/DiscreteMathematicsTests.swift#L37-L47) makes `factorial(21)` return `nil`. |
+| [Problem Solving](ProblemSolving/README.md) | Two Sum, balanced brackets, maximum subarray and shortest reach | [All negative values](Tests/ProblemSolvingTests/PracticeTests.swift#L22-L28) give a maximum sum of `-2` for `[-3, -2, -9]`. |
+
+Run one example by its test name, for instance
+
+```sh
+swift test --filter minimumCoinsHandlesGreedyCounterexampleAndImpossibleAmounts
+```
 
 The guides link to the library code and explain time and space complexity. Swift Package sources are in `Sources/`, and the test targets in `Tests/` mirror the four library products.
 
