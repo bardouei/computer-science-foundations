@@ -1,5 +1,9 @@
 # Computer Science Foundations
 
+[![Swift CI](https://github.com/bardouei/computer-science-foundations/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/bardouei/computer-science-foundations/actions/workflows/ci.yml)
+
+[Contributing](CONTRIBUTING.md) · [Change log](CHANGELOG.md)
+
 A Swift 6 package of study notes, executable examples and tested implementations for algorithms, data structures, discrete mathematics and problem solving. It uses the Swift standard library and has no external package dependencies.
 
 ## Run the examples and tests
